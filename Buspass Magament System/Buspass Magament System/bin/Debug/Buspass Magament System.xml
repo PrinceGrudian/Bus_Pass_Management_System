@@ -1,0 +1,196 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+BuspassMagamentSystem
+</name>
+</assembly>
+<members>
+<member name="T:Buspass_Magament_System.BuspassDatabaseDataSet.Buspass_std_listDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:Buspass_Magament_System.BuspassDatabaseDataSet.Buspass_std_list1DataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:Buspass_Magament_System.BuspassDatabaseDataSet.Buspass_std_listRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:Buspass_Magament_System.BuspassDatabaseDataSet.Buspass_std_list1Row">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:Buspass_Magament_System.BuspassDatabaseDataSet.Buspass_std_listRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:Buspass_Magament_System.BuspassDatabaseDataSet.Buspass_std_list1RowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:Buspass_Magament_System.BuspassDatabaseDataSet">
+	<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member><member name="T:Buspass_Magament_System.BuspassDatabaseDataSetTableAdapters.Buspass_std_listTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:Buspass_Magament_System.BuspassDatabaseDataSetTableAdapters.Buspass_std_list1TableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="M:Buspass_Magament_System.BuspassDatabaseDataSetTableAdapters.TableAdapterManager.UpdateUpdatedRows(Buspass_Magament_System.BuspassDatabaseDataSet,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Update rows in top-down order.
+</summary>
+</member><member name="M:Buspass_Magament_System.BuspassDatabaseDataSetTableAdapters.TableAdapterManager.UpdateInsertedRows(Buspass_Magament_System.BuspassDatabaseDataSet,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Insert rows in top-down order.
+</summary>
+</member><member name="M:Buspass_Magament_System.BuspassDatabaseDataSetTableAdapters.TableAdapterManager.UpdateDeletedRows(Buspass_Magament_System.BuspassDatabaseDataSet,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Delete rows in bottom-up order.
+</summary>
+</member><member name="M:Buspass_Magament_System.BuspassDatabaseDataSetTableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+</summary>
+</member><member name="M:Buspass_Magament_System.BuspassDatabaseDataSetTableAdapters.TableAdapterManager.UpdateAll(Buspass_Magament_System.BuspassDatabaseDataSet)">
+	<summary>
+Update all changes to the dataset.
+</summary>
+</member><member name="T:Buspass_Magament_System.BuspassDatabaseDataSetTableAdapters.TableAdapterManager.UpdateOrderOption">
+	<summary>
+Update Order Option
+</summary>
+</member><member name="T:Buspass_Magament_System.BuspassDatabaseDataSetTableAdapters.TableAdapterManager.SelfReferenceComparer">
+	<summary>
+Used to sort self-referenced table's rows
+</summary>
+</member><member name="T:Buspass_Magament_System.BuspassDatabaseDataSetTableAdapters.TableAdapterManager">
+	<summary>
+TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+</summary>
+</member><member name="P:Buspass_Magament_System.My.Resources.Resources.ResourceManager">
+	<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member><member name="P:Buspass_Magament_System.My.Resources.Resources.Culture">
+	<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member><member name="T:Buspass_Magament_System.My.Resources.Resources">
+	<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member><member name="T:Buspass_Magament_System.BuspassDatabaseDataSet122.Buspass_std_listDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:Buspass_Magament_System.BuspassDatabaseDataSet122.Buspass_std_listRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:Buspass_Magament_System.BuspassDatabaseDataSet122.Buspass_std_listRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:Buspass_Magament_System.BuspassDatabaseDataSet122">
+	<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member><member name="T:Buspass_Magament_System.BuspassDatabaseDataSet122TableAdapters.Buspass_std_listTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="M:Buspass_Magament_System.BuspassDatabaseDataSet122TableAdapters.TableAdapterManager.UpdateUpdatedRows(Buspass_Magament_System.BuspassDatabaseDataSet122,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Update rows in top-down order.
+</summary>
+</member><member name="M:Buspass_Magament_System.BuspassDatabaseDataSet122TableAdapters.TableAdapterManager.UpdateInsertedRows(Buspass_Magament_System.BuspassDatabaseDataSet122,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Insert rows in top-down order.
+</summary>
+</member><member name="M:Buspass_Magament_System.BuspassDatabaseDataSet122TableAdapters.TableAdapterManager.UpdateDeletedRows(Buspass_Magament_System.BuspassDatabaseDataSet122,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Delete rows in bottom-up order.
+</summary>
+</member><member name="M:Buspass_Magament_System.BuspassDatabaseDataSet122TableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+</summary>
+</member><member name="M:Buspass_Magament_System.BuspassDatabaseDataSet122TableAdapters.TableAdapterManager.UpdateAll(Buspass_Magament_System.BuspassDatabaseDataSet122)">
+	<summary>
+Update all changes to the dataset.
+</summary>
+</member><member name="T:Buspass_Magament_System.BuspassDatabaseDataSet122TableAdapters.TableAdapterManager.UpdateOrderOption">
+	<summary>
+Update Order Option
+</summary>
+</member><member name="T:Buspass_Magament_System.BuspassDatabaseDataSet122TableAdapters.TableAdapterManager.SelfReferenceComparer">
+	<summary>
+Used to sort self-referenced table's rows
+</summary>
+</member><member name="T:Buspass_Magament_System.BuspassDatabaseDataSet122TableAdapters.TableAdapterManager">
+	<summary>
+TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+</summary>
+</member><member name="T:Buspass_Magament_System.BuspassDatabaseDataSet12.Buspass_std_listDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:Buspass_Magament_System.BuspassDatabaseDataSet12.Buspass_std_listRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:Buspass_Magament_System.BuspassDatabaseDataSet12.Buspass_std_listRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:Buspass_Magament_System.BuspassDatabaseDataSet12">
+	<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member><member name="T:Buspass_Magament_System.BuspassDatabaseDataSet12TableAdapters.Buspass_std_listTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="M:Buspass_Magament_System.BuspassDatabaseDataSet12TableAdapters.TableAdapterManager.UpdateUpdatedRows(Buspass_Magament_System.BuspassDatabaseDataSet12,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Update rows in top-down order.
+</summary>
+</member><member name="M:Buspass_Magament_System.BuspassDatabaseDataSet12TableAdapters.TableAdapterManager.UpdateInsertedRows(Buspass_Magament_System.BuspassDatabaseDataSet12,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Insert rows in top-down order.
+</summary>
+</member><member name="M:Buspass_Magament_System.BuspassDatabaseDataSet12TableAdapters.TableAdapterManager.UpdateDeletedRows(Buspass_Magament_System.BuspassDatabaseDataSet12,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Delete rows in bottom-up order.
+</summary>
+</member><member name="M:Buspass_Magament_System.BuspassDatabaseDataSet12TableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+</summary>
+</member><member name="M:Buspass_Magament_System.BuspassDatabaseDataSet12TableAdapters.TableAdapterManager.UpdateAll(Buspass_Magament_System.BuspassDatabaseDataSet12)">
+	<summary>
+Update all changes to the dataset.
+</summary>
+</member><member name="T:Buspass_Magament_System.BuspassDatabaseDataSet12TableAdapters.TableAdapterManager.UpdateOrderOption">
+	<summary>
+Update Order Option
+</summary>
+</member><member name="T:Buspass_Magament_System.BuspassDatabaseDataSet12TableAdapters.TableAdapterManager.SelfReferenceComparer">
+	<summary>
+Used to sort self-referenced table's rows
+</summary>
+</member><member name="T:Buspass_Magament_System.BuspassDatabaseDataSet12TableAdapters.TableAdapterManager">
+	<summary>
+TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+</summary>
+</member>
+</members>
+</doc>
